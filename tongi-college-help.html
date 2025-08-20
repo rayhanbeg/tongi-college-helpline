@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tongi College Student Help Centre</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎓</text></svg>">
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <!-- Header -->
+  <header class="bg-blue-700 text-white p-4 flex items-center justify-between shadow">
+    <div class="flex items-center space-x-2">
+      <!-- Inline SVG Logo -->
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422A12.083 12.083 0 0112 21.5c-2.273-2.09-4.356-4.517-6.16-7.078L12 14z" />
+      </svg>
+      <h1 class="text-xl font-bold">Tongi College Help Centre</h1>
+    </div>
+    <nav class="space-x-4">
+      <a href="#services" class="hover:underline">সেবা</a>
+      <a href="#notice" class="hover:underline">নোটিশ</a>
+      <a href="#resources" class="hover:underline">রিসোর্স</a>
+      <a href="#contact" class="hover:underline">যোগাযোগ</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-blue-100 text-center py-16">
+    <h2 class="text-3xl font-bold mb-4">সকল শিক্ষার্থীর জন্য সহায়তা কেন্দ্র</h2>
+    <p class="text-lg mb-6">টঙ্গী কলেজ শিক্ষার্থীদের সমস্যা সমাধান, নোটিশ, রিসোর্স ও যোগাযোগের জন্য একমাত্র প্ল্যাটফর্ম।</p>
+    <a href="https://wa.me/8801304272953" target="_blank" class="bg-green-500 text-white px-6 py-2 rounded-lg shadow hover:bg-green-600">WhatsApp-এ যোগাযোগ করুন</a>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="p-8 grid md:grid-cols-3 gap-6">
+    <div class="bg-white shadow rounded-xl p-6">
+      <h3 class="font-bold text-lg mb-2">অভিযোগ জমা</h3>
+      <p>শিক্ষার্থীরা তাদের যেকোনো সমস্যা বা অভিযোগ অনলাইনে জমা দিতে পারবেন।</p>
+    </div>
+    <div class="bg-white shadow rounded-xl p-6">
+      <h3 class="font-bold text-lg mb-2">নোটিশ বোর্ড</h3>
+      <p>কলেজ কর্তৃপক্ষের সকল গুরুত্বপূর্ণ নোটিশ ও আপডেট এক জায়গায় পাওয়া যাবে।</p>
+    </div>
+    <div class="bg-white shadow rounded-xl p-6">
+      <h3 class="font-bold text-lg mb-2">শিক্ষা রিসোর্স</h3>
+      <p>বিভিন্ন শিক্ষামূলক বই, নোটস, ও পরীক্ষার প্রস্তুতি সহায়িকা।</p>
+    </div>
+  </section>
+
+  <!-- Notice Board -->
+  <section id="notice" class="bg-gray-100 p-8">
+    <h3 class="text-2xl font-bold mb-4">📢 নোটিশ বোর্ড</h3>
+    <ul id="noticeList" class="space-y-2">
+      <li class="bg-white shadow p-3 rounded">📌 ক্লাস রুটিন প্রকাশিত হয়েছে।</li>
+      <li class="bg-white shadow p-3 rounded">📌 আগামী সোমবার পরীক্ষা অনুষ্ঠিত হবে।</li>
+    </ul>
+    <!-- Admin Notice Form -->
+    <div class="mt-6 bg-white p-4 rounded shadow">
+      <h4 class="font-bold mb-2">অ্যাডমিন নোটিশ যোগ করুন</h4>
+      <input type="text" id="noticeInput" placeholder="নোটিশ লিখুন" class="border p-2 w-full rounded mb-2">
+      <button onclick="addNotice()" class="bg-blue-600 text-white px-4 py-2 rounded">নোটিশ যোগ করুন</button>
+    </div>
+  </section>
+
+  <!-- Resources -->
+  <section id="resources" class="p-8">
+    <h3 class="text-2xl font-bold mb-4">📚 শিক্ষামূলক রিসোর্স</h3>
+    <ul class="list-disc ml-6 space-y-2">
+      <li><a href="#" class="text-blue-600 hover:underline">পাঠ্যপুস্তক PDF</a></li>
+      <li><a href="#" class="text-blue-600 hover:underline">মডেল টেস্ট প্রশ্ন</a></li>
+      <li><a href="#" class="text-blue-600 hover:underline">গুরুত্বপূর্ণ নোটস</a></li>
+    </ul>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-gray-100 p-8">
+    <h3 class="text-2xl font-bold mb-4">❓ সাধারণ প্রশ্নোত্তর</h3>
+    <div class="space-y-3">
+      <div class="bg-white p-4 rounded shadow">
+        <p class="font-semibold">👉 কিভাবে অভিযোগ জমা দিব?</p>
+        <p>অনলাইনে ফর্ম পূরণ করলেই অভিযোগ জমা হবে এবং কর্তৃপক্ষ WhatsApp এ যোগাযোগ করবে।</p>
+      </div>
+      <div class="bg-white p-4 rounded shadow">
+        <p class="font-semibold">👉 কলেজ কর্তৃপক্ষের সাথে সরাসরি যোগাযোগ কিভাবে করবো?</p>
+        <p>WhatsApp বা কল বাটন ব্যবহার করতে পারেন।</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="p-8 text-center">
+    <h3 class="text-2xl font-bold mb-4">📞 যোগাযোগ করুন</h3>
+    <p>আপনার যেকোনো সমস্যা বা প্রশ্নের জন্য আমাদের সাথে যোগাযোগ করুন।</p>
+    <div class="mt-4 space-x-4">
+      <a href="tel:+8801304272953" class="bg-blue-600 text-white px-6 py-2 rounded-lg">কল করুন</a>
+      <a href="https://wa.me/8801304272953" target="_blank" class="bg-green-500 text-white px-6 py-2 rounded-lg">WhatsApp</a>
+    </div>
+    <div class="mt-6">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3652.353!2d90.3946!3d23.907!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c575d74159e5%3A0xa9e6a5d4a5a85f!2sTongi%20College!5e0!3m2!1sen!2sbd!4v0000000000" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </section>
+
+  <footer class="bg-blue-700 text-white text-center p-4 mt-6">
+    © 2025 Tongi College Help Centre | Developed with ❤️
+  </footer>
+
+  <script>
+    // Load saved notices from localStorage
+    document.addEventListener("DOMContentLoaded", () => {
+      const savedNotices = JSON.parse(localStorage.getItem("notices")) || [];
+      savedNotices.forEach(n => addNoticeToDOM(n));
+    });
+
+    function addNotice() {
+      const input = document.getElementById("noticeInput");
+      const text = input.value.trim();
+      if (!text) return;
+      addNoticeToDOM(text);
+      const savedNotices = JSON.parse(localStorage.getItem("notices")) || [];
+      savedNotices.push(text);
+      localStorage.setItem("notices", JSON.stringify(savedNotices));
+      input.value = "";
+    }
+
+    function addNoticeToDOM(text) {
+      const li = document.createElement("li");
+      li.className = "bg-white shadow p-3 rounded";
+      li.textContent = "📌 " + text;
+      document.getElementById("noticeList").appendChild(li);
+    }
+  </script>
+</body>
+</html>
